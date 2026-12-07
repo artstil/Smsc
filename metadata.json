@@ -1,0 +1,6 @@
+{
+  "name": "SMSC Ledger - Community Canteen",
+  "description": "Digital canteen chit ledger, account credit standing, snack catalog, transparent debt audits, and executive reports for the SMSC community.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
